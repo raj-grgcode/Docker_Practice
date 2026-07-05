@@ -1,0 +1,4 @@
+Docker Desktop Installer.exe
+__pycache__
+*.pyc
+.venv
